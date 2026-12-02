@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "documento": "introduccion_rag.pdf",
+        "pagina": 1,
+        "texto": "Introduccion a RAG\n\n\nRAG significa Retrieval-Augmented Generation. Es una arquitectura que combina\nrecuperacion de informacion con generacion de texto.\n\nSu objetivo es mejorar las respuestas de un modelo de lenguaje utilizando documentos\nexternos.\n\nUn sistema RAG puede consultar manuales, informes, documentacion tecnica y otras\nfuentes de conocimiento."
+    },
+    {
+        "id": 2,
+        "documento": "introduccion_rag.pdf",
+        "pagina": 2,
+        "texto": "Procesamiento documental\n\n\nEl procesamiento documental permite extraer texto de archivos PDF para su posterior\nanalisis.\n\nUna tecnica importante es el chunking, que divide el texto en fragmentos pequenos.\n\nLos fragmentos pueden conservar informacion sobre el nombre del documento y su pagina\nde origen."
+    },
+    {
+        "id": 3,
+        "documento": "introduccion_rag.pdf",
+        "pagina": 3,
+        "texto": "Embeddings y busqueda semantica\n\n\nLos embeddings representan textos mediante vectores numericos que permiten comparar\nsu significado.\n\nHugging Face dispone de modelos que pueden generar representaciones vectoriales del\ntexto.\n\nLa busqueda semantica permite recuperar fragmentos relevantes incluso cuando las\npalabras de una pregunta no coinciden exactamente con el documento."
+    },
+    {
+        "id": 4,
+        "documento": "introduccion_rag.pdf",
+        "pagina": 4,
+        "texto": "Generacion de respuestas\n\n\nUn sistema RAG recupera fragmentos relevantes y los proporciona como contexto a un\nmodelo generativo de lenguaje.\n\nEl modelo utiliza ese contexto para construir una respuesta relacionada con la pregunta.\n\nLas respuestas deben asociarse con sus fuentes. Cuando no exista informacion suficiente,\nel sistema debe reconocer esa limitacion."
+    }
+]

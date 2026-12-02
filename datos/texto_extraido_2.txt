@@ -1,0 +1,60 @@
+
+Documento: big_data.pdf
+Pagina: 1
+Introduccion a Big Data
+
+
+Big Data se refiere al manejo de grandes volumenes de datos que se generan diariamente
+en diferentes fuentes de informacion.
+
+Estos datos pueden provenir de redes sociales, empresas, dispositivos moviles y sistemas
+digitales.
+
+Su analisis permite obtener informacion util para comprender situaciones y tomar
+decisiones.
+--------------------------------------------------
+
+Documento: big_data.pdf
+Pagina: 2
+Caracteristicas de Big Data
+
+
+Big Data se caracteriza principalmente por las cinco V: volumen, velocidad, variedad,
+veracidad y valor.
+
+El volumen representa la cantidad de datos almacenados. La velocidad se relaciona con la
+rapidez con que se generan y procesan.
+
+La variedad incluye diferentes formatos de datos, mientras que la veracidad se refiere a su
+calidad y el valor a la utilidad de la informacion.
+--------------------------------------------------
+
+Documento: big_data.pdf
+Pagina: 3
+Procesamiento de datos
+
+
+El procesamiento de datos consiste en recopilar, organizar y transformar informacion para
+facilitar su analisis.
+
+Durante este proceso se pueden eliminar datos duplicados, corregir errores y organizar
+registros.
+
+Python es una herramienta utilizada para trabajar con datos mediante bibliotecas como
+Pandas y NumPy.
+--------------------------------------------------
+
+Documento: big_data.pdf
+Pagina: 4
+Almacenamiento y analisis
+
+
+El almacenamiento de datos permite conservar grandes cantidades de informacion para su
+posterior consulta.
+
+Existen tecnologias como Hadoop y Spark que facilitan el procesamiento distribuido de
+datos.
+
+El analisis de informacion permite identificar patrones, tendencias y relaciones que ayudan
+a mejorar la toma de decisiones.
+--------------------------------------------------

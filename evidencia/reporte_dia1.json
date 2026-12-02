@@ -1,0 +1,12 @@
+{
+    "fecha": "2026-12-01T06:14:20",
+    "documentos_procesados": 1,
+    "total_fragmentos": 4,
+    "detalle": [
+        {
+            "documento": "introduccion_rag.pdf",
+            "paginas_con_texto": 4,
+            "fragmentos": 4
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+[
+    {
+        "fecha": "2026-12-01T17:49:58",
+        "pregunta": "¿Cómo se dividen los documentos en fragmentos?",
+        "respuesta": "El proceso de dividir los documentos en fragmentos depende de la tecnología de procesamiento documental utilizada. Sin embargo, generalmente, estos fragmentos son:\n\n1. **Nombre del Documento**: El nombre del documento se incluye en cada fragmento.\n2. **Pagina de Origen**: La página original donde se encuentra el documento se incluye también en cada fragmento.\n\nEs importante notar que este método solo proporciona una representación superficial del contenido del documento. Para obtener una versión más detallada, puede ser necesario realizar un análisis más profundo utilizando técnicas como el análisis de texto corporativo o el uso de herramientas de procesamiento de texto avanzados.",
+        "fuentes": [
+            {
+                "id": 2,
+                "documento": "introduccion_rag.pdf",
+                "pagina": 2,
+                "similitud": 0.5606,
+                "texto": "Procesamiento documental\n\n\nEl procesamiento documental permite extraer texto de archivos PDF para su posterior\nanalisis.\n\nUna tecnica importante es el chunking, que divide el texto en fragmentos pequenos.\n\nLos fragmentos pueden conservar informacion sobre el nombre del documento y su pagina\nde origen."
+            }
+        ]
+    }
+]

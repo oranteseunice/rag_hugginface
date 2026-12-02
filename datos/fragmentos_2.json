@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "documento": "big_data.pdf",
+        "pagina": 1,
+        "texto": "Introduccion a Big Data\n\n\nBig Data se refiere al manejo de grandes volumenes de datos que se generan diariamente\nen diferentes fuentes de informacion.\n\nEstos datos pueden provenir de redes sociales, empresas, dispositivos moviles y sistemas\ndigitales.\n\nSu analisis permite obtener informacion util para comprender situaciones y tomar\ndecisiones."
+    },
+    {
+        "id": 2,
+        "documento": "big_data.pdf",
+        "pagina": 2,
+        "texto": "Caracteristicas de Big Data\n\n\nBig Data se caracteriza principalmente por las cinco V: volumen, velocidad, variedad,\nveracidad y valor.\n\nEl volumen representa la cantidad de datos almacenados. La velocidad se relaciona con la\nrapidez con que se generan y procesan.\n\nLa variedad incluye diferentes formatos de datos, mientras que la veracidad se refiere a su\ncalidad y el valor a la utilidad de la informacion."
+    },
+    {
+        "id": 3,
+        "documento": "big_data.pdf",
+        "pagina": 3,
+        "texto": "Procesamiento de datos\n\n\nEl procesamiento de datos consiste en recopilar, organizar y transformar informacion para\nfacilitar su analisis.\n\nDurante este proceso se pueden eliminar datos duplicados, corregir errores y organizar\nregistros.\n\nPython es una herramienta utilizada para trabajar con datos mediante bibliotecas como\nPandas y NumPy."
+    },
+    {
+        "id": 4,
+        "documento": "big_data.pdf",
+        "pagina": 4,
+        "texto": "Almacenamiento y analisis\n\n\nEl almacenamiento de datos permite conservar grandes cantidades de informacion para su\nposterior consulta.\n\nExisten tecnologias como Hadoop y Spark que facilitan el procesamiento distribuido de\ndatos.\n\nEl analisis de informacion permite identificar patrones, tendencias y relaciones que ayudan\na mejorar la toma de decisiones."
+    }
+]

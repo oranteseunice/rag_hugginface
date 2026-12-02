@@ -1,0 +1,29 @@
+[
+    {
+        "fecha": "2026-12-01T07:28:22",
+        "pregunta": "¿Qué significa RAG?",
+        "resultados": [
+            {
+                "id": 1,
+                "documento": "introduccion_rag.pdf",
+                "pagina": 1,
+                "similitud": 0.692,
+                "texto": "Introduccion a RAG\n\n\nRAG significa Retrieval-Augmented Generation. Es una arquitectura que combina\nrecuperacion de informacion con generacion de texto.\n\nSu objetivo es mejorar las respuestas de un modelo de lenguaje utilizando documentos\nexternos.\n\nUn sistema RAG puede consultar manuales, informes, documentacion tecnica y otras\nfuentes de conocimiento."
+            },
+            {
+                "id": 4,
+                "documento": "introduccion_rag.pdf",
+                "pagina": 4,
+                "similitud": 0.3403,
+                "texto": "Generacion de respuestas\n\n\nUn sistema RAG recupera fragmentos relevantes y los proporciona como contexto a un\nmodelo generativo de lenguaje.\n\nEl modelo utiliza ese contexto para construir una respuesta relacionada con la pregunta.\n\nLas respuestas deben asociarse con sus fuentes. Cuando no exista informacion suficiente,\nel sistema debe reconocer esa limitacion."
+            },
+            {
+                "id": 3,
+                "documento": "introduccion_rag.pdf",
+                "pagina": 3,
+                "similitud": 0.2119,
+                "texto": "Embeddings y busqueda semantica\n\n\nLos embeddings representan textos mediante vectores numericos que permiten comparar\nsu significado.\n\nHugging Face dispone de modelos que pueden generar representaciones vectoriales del\ntexto.\n\nLa busqueda semantica permite recuperar fragmentos relevantes incluso cuando las\npalabras de una pregunta no coinciden exactamente con el documento."
+            }
+        ]
+    }
+]
